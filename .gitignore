@@ -1,0 +1,6 @@
+.env
+keys/
+backups/
+bin/
+
+.gocache/
