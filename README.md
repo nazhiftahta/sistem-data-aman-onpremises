@@ -8,12 +8,12 @@ Backend ini menyimpan data pribadi sintetis pada server **on-premise** (PostgreS
 
 ## Anggota Kelompok & Pembagian Tugas
 
-| Nama | NIM | Fokus & Kode Tugas | File Utama |
-| :--- | :--- | :--- | :--- |
-| Nazhif Tahta ‘Aunillah | 103052400079 | Autentikasi & Kueri User (`A1`, `A2`, `A3`, `S1–S2`) | `internal/auth/password.go`, `internal/auth/jwt.go`, `internal/store/queries.go`, `internal/handler/auth.go` |
-| Juandika Akmal Farros | 103052400021 | Otorisasi & Audit Log (`A4`, `A5`, `A6`, `S4`) | `internal/middleware/authn.go`, `internal/middleware/authz.go`, `internal/middleware/audit.go`, `internal/store/queries.go` |
-| [Isi Nama Anggota 3] | [Isi NIM] | Anonimisasi & Rilis Publik (`R1–R5`, `S3`, `S5`) | `internal/anonymize/anonymize.go`, `internal/store/queries.go`, `internal/handler/release.go` |
-| [Isi Nama Anggota 4] | [Isi NIM] | Backup, Hardening & Dokumentasi (`B1–B3`, Hardening `S`) | `scripts/backup.sh`, `scripts/restore.sh`, `scripts/drill.sh`, `policy.json`, `.gitignore` |
+| Nama | NIM | Fokus & Kode Tugas | File Utama | Reviewer Silang |
+| :--- | :--- | :--- | :--- | :--- |
+| Juandika Akmal Farros | 103052400021 | Autentikasi & Kueri User (`A1`, `A2`, `A3`, `S1–S2`): password hashing, JWT RS256, cari user, login & lockout 5× → `429`; uji Insomnia `B1–B6` | `internal/auth/password.go`, `internal/auth/jwt.go`, `internal/store/queries.go`, `internal/handler/auth.go` | Ghazy Abdad Taqiyuddin |
+| Azka Syamil Deswandi | 103052400040 | Otorisasi & Audit Log (`A4`, `A5`, `A6`, `S4`): AuthN middleware, `RequireRole`, audit middleware, insert audit log; uji Insomnia `C4`, `C7`, `E1–E3` | `internal/middleware/authn.go`, `internal/middleware/authz.go`, `internal/middleware/audit.go`, `internal/store/queries.go` | Juandika Akmal Farros |
+| Nazhif Tahta ‘Aunillah | 103052400079 | Anonimisasi & Rilis Publik (`R1–R5`, `S3`, `S5`): fungsi `k`-anonymity & `l`-diversity, kueri & endpoint rilis; uji Insomnia `C1–C2`, `D1` | `internal/anonymize/anonymize.go`, `internal/store/queries.go`, `internal/handler/release.go` | Azka Syamil Deswandi |
+| Ghazy Abdad Taqiyuddin | 103052430006 | Backup, Hardening & Dokumentasi (`B1–B3`, Hardening `S`): `backup.sh`, `restore.sh`, `drill.sh` (termasuk perbaikan `'/'`), `policy.json`, `.gitignore`, repo Git, dan koordinasi laporan/slide | `scripts/backup.sh`, `scripts/restore.sh`, `scripts/drill.sh`, `policy.json`, `.gitignore` | Nazhif Tahta ‘Aunillah |
 
 ## Prasyarat
 
